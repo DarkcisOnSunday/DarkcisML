@@ -539,7 +539,6 @@ static LRESULT CALLBACK WindowProc(HWND hwnd, UINT uMsg, WPARAM wParam, LPARAM l
     }
 }
 
-#define VK_USE_PLATFORM_WIN32_KHR
 #include <vulkan/vulkan.h>
 
 const char** AppWindow::GetRequiredVulkanInstanceExtensions(uint32_t* extentions_count, bool debug) const
